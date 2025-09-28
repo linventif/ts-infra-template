@@ -1,0 +1,194 @@
+# ========================
+# Dependencies
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# ========================
+# Build outputs
+# ========================
+dist/
+out/
+build/
+*.tgz
+*.tar.gz
+
+# ========================
+# TypeScript
+# ========================
+*.tsbuildinfo
+*.d.ts.map
+
+# ========================
+# Testing & Coverage
+# ========================
+coverage/
+*.lcov
+.nyc_output/
+test-results/
+playwright-report/
+test-results.xml
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# ========================
+# Environment files
+# ========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# ========================
+# Caches
+# ========================
+.cache/
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.next/
+.nuxt/
+.vuepress/dist/
+.serverless/
+.fusebox/
+
+# ========================
+# Turbo
+# ========================
+.turbo/
+
+# ========================
+# IDEs and editors
+# ========================
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================
+# OS generated files
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ========================
+# Docker
+# ========================
+.dockerignore
+
+# ========================
+# Prisma
+# ========================
+# Keep migrations and schema
+
+# ========================
+# MinIO/S3
+# ========================
+.minio.sys/
+
+# ========================
+# Sentry
+# ========================
+.sentryclirc
+
+# ========================
+# Temporary files
+# ========================
+*.tmp
+*.temp
+.temp/
+.tmp/
+
+# ========================
+# Runtime data
+# ========================
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ========================
+# Optional npm cache directory
+# ========================
+.npm
+
+# ========================
+# Optional REPL history
+# ========================
+.node_repl_history
+
+# ========================
+# Output of 'npm pack'
+# ========================
+*.tgz
+
+# ========================
+# Yarn Integrity file
+# ========================
+.yarn-integrity
+
+# ========================
+# Stores VSCode versions used for testing VSCode extensions
+# ========================
+.vscode-test/
+
+# ========================
+# Local history (VS Code)
+# ========================
+.history/
+
+# ========================
+# JetBrains IDEs
+# ========================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ========================
+# Certificates
+# ========================
+*.pem
+*.key
+*.crt
+*.csr
+
+# ========================
+# Database files
+# ========================
+*.sqlite
+*.sqlite3
+*.db
+
+# ========================
+# Package manager locks (optional - uncomment if needed)
+# ========================
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml

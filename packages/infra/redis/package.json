@@ -1,0 +1,17 @@
+{
+  "name": "@infra/redis",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -b",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "ioredis": "^5.6.1",
+    "redis": "^4.7.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

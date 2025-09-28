@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.turbo/
+coverage/
+*.min.js
+*.d.ts
+.next/
+.cache/
+prisma/migrations/
+apps/rest/src/**/*.d.ts
+packages/**/dist/
+packages/**/build/

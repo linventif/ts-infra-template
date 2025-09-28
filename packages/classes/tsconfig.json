@@ -1,0 +1,28 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "dist",
+    "rootDir": "src",
+    "noEmit": false,
+    "emitDeclarationOnly": true
+  },
+  "include": ["src/**/*"],
+  "references": [
+    {
+      "path": "../schemas"
+    },
+    {
+      "path": "../infra/prisma"
+    },
+    {
+      "path": "../infra/redis"
+    },
+    {
+      "path": "../utils"
+    },
+    {
+      "path": "../infra/mongo"
+    }
+  ]
+}

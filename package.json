@@ -3,14 +3,81 @@
 	"module": "index.ts",
 	"type": "module",
 	"private": true,
-	"packageManager": "bun@1.2.21",
+	"version": "5.0.0",
+	"packageManager": "bun@1.2.17",
+	"workspaces": [
+		"apps/*",
+		"packages/schemas",
+		"packages/classes",
+		"packages/config",
+		"packages/utils",
+		"packages/locales",
+		"packages/infra/*"
+	],
+	"scripts": {
+		"test": "vitest",
+		"test:ui": "vitest --ui",
+		"test:run": "vitest run",
+		"test:coverage": "vitest run --coverage",
+		"test:watch": "vitest --watch",
+		"test:packages": "turbo test --filter=./packages/*",
+		"test:apps": "turbo test --filter=./apps/*",
+		"lint": "eslint . --ext .ts,.tsx,.js,.jsx",
+		"lint:fix": "eslint . --ext .ts,.tsx,.js,.jsx --fix",
+		"lint:staged": "eslint --ext .ts,.tsx,.js,.jsx",
+		"format": "prettier --write .",
+		"format:check": "prettier --check .",
+		"format:staged": "prettier --write",
+		"quality": "bun run format && bun run lint:fix",
+		"quality:check": "bun run format:check && bun run lint",
+		"dev": "turbo dev",
+		"build": "turbo build",
+		"build:schemas": "turbo build --filter=@schemas",
+		"build:config": "turbo build --filter=@config",
+		"build:utils": "turbo build --filter=@utils",
+		"build:classes": "turbo build --filter=@classes",
+		"build:packages": "turbo build --filter=./packages/*",
+		"build:infra": "turbo build --filter=./packages/infra/*",
+		"prisma:generate": "bunx prisma generate",
+		"prisma:push": "bunx prisma db push",
+		"prisma:migrate": "bunx prisma migrate dev",
+		"prisma:migration:create": "bunx prisma migrate dev --create-only",
+		"prisma:migrate:prod": "bunx prisma migrate deploy",
+		"typecheck": "turbo typecheck"
+	},
+	"lint-staged": {
+		"*.{ts,tsx,js,jsx}": [
+			"eslint --fix",
+			"prettier --write"
+		],
+		"*.{json,md,yml,yaml}": [
+			"prettier --write"
+		]
+	},
 	"devDependencies": {
-		"@types/bun": "latest"
+		"@stylistic/eslint-plugin": "^5.3.1",
+		"@types/bun": "latest",
+		"@types/supertest": "^6.0.3",
+		"@typescript-eslint/eslint-plugin": "^8.42.0",
+		"@typescript-eslint/parser": "^8.42.0",
+		"@vitest/coverage-v8": "^3.2.4",
+		"@vitest/ui": "^3.2.4",
+		"eslint": "^9.35.0",
+		"eslint-config-prettier": "^10.1.8",
+		"eslint-plugin-import": "^2.32.0",
+		"eslint-plugin-prettier": "^5.5.4",
+		"eslint-plugin-unused-imports": "^4.2.0",
+		"happy-dom": "^18.0.1",
+		"husky": "^9.1.7",
+		"lint-staged": "^16.1.6",
+		"prettier": "^3.6.2",
+		"supertest": "^7.1.4",
+		"vitest": "^3.2.4"
 	},
 	"peerDependencies": {
 		"typescript": "^5"
 	},
 	"dependencies": {
-		"turbo": "^2.5.8"
+		"turbo": "^2.5.6"
 	}
 }

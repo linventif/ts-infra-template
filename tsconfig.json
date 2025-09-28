@@ -7,23 +7,68 @@
     "moduleDetection": "force",
     "jsx": "react-jsx",
     "allowJs": true,
-
     // Bundler mode
     "moduleResolution": "bundler",
     "allowImportingTsExtensions": true,
     "verbatimModuleSyntax": true,
     "noEmit": true,
-
     // Best practices
     "strict": true,
     "skipLibCheck": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedIndexedAccess": true,
     "noImplicitOverride": true,
-
     // Some stricter flags (disabled by default)
     "noUnusedLocals": false,
     "noUnusedParameters": false,
-    "noPropertyAccessFromIndexSignature": false
-  }
+    "noPropertyAccessFromIndexSignature": false,
+    // Customization
+    "baseUrl": ".",
+    "paths": {
+      "@schemas/*": ["packages/schemas/src/*"],
+      "@classes/*": ["packages/classes/src/*"],
+      "@config/*": ["packages/config/src/*"],
+      "@utils/*": ["packages/utils/src/*"],
+      "@locales/*": ["packages/locales/src/*"],
+      "@infra/drizzle": ["packages/infra/drizzle/src"],
+      "@infra/redis": ["packages/infra/redis/src"],
+      "@infra/minio": ["packages/infra/minio/src"]
+    }
+  },
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/schemas"
+    },
+    {
+      "path": "./apps/rest"
+    },
+    {
+      "path": "./packages/config"
+    },
+    {
+      "path": "./packages/utils"
+    },
+    {
+      "path": "./packages/locales"
+    },
+    {
+      "path": "./packages/classes"
+    },
+    {
+      "path": "./packages/infra/prisma"
+    },
+    {
+      "path": "./packages/infra/redis"
+    },
+    {
+      "path": "./packages/infra/mongo"
+    },
+    {
+      "path": "./packages/infra/minio"
+    },
+    {
+      "path": "./packages/infra/steam"
+    }
+  ]
 }
